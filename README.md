@@ -1,0 +1,2 @@
+# easyserver
+easy eaglercraft server
